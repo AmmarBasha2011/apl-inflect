@@ -1,0 +1,20 @@
+{
+  "name": "inflect",
+  "package": "inflect",
+  "version": "1.0.0",
+  "title": "مكتبة inflect — الجمع والأرقام الإنجليزية للغة APL",
+  "description": "الجمع والأرقام الإنجليزية. كلمات عربية للغة APL تلف حزمة inflect.",
+  "entry": "inflect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "inflect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "inflect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-inflect"
+}
